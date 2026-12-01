@@ -1,5 +1,16 @@
 [
  {
+  "key": "abandonedcargo",
+  "name": "Abandoned Cargo",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Wood",
+  "stackSize": null,
+  "weight": null,
+  "blueprint": null
+ },
+ {
   "key": "aberranthelmetskin",
   "name": "Aberrant Helmet Skin",
   "nameJa": null,
@@ -19437,6 +19448,17 @@
   }
  },
  {
+  "key": "dragonhorn",
+  "name": "Dragon Horn",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Tools",
+  "stackSize": 1,
+  "weight": null,
+  "blueprint": null
+ },
+ {
   "key": "dragontrophy",
   "name": "Dragon Trophy",
   "nameJa": "ドラゴンのハンティングトロフィー",
@@ -20491,44 +20513,6 @@
   }
  },
  {
-  "key": "electronicbinocularssurvivalevolved",
-  "name": "Electronic Binoculars (Survival Evolved)",
-  "nameJa": null,
-  "nameJaSource": null,
-  "itemId": null,
-  "category": "Tools",
-  "stackSize": 100,
-  "weight": 0.5,
-  "blueprint": "\"Blueprint'/Game/ScorchedEarth/WeaponElectronicBinoculars/PrimalItem_WeaponElectronicBinoculars.PrimalItem_WeaponElectronicBinoculars'\"",
-  "crafting": {
-   "category": "Tools",
-   "requiredLevel": null,
-   "engramPoints": null,
-   "craftingTimeSec": 5,
-   "craftedIn": [
-    "Inventory"
-   ],
-   "ingredients": [
-    {
-     "name": "Metal Ingot or Scrap Metal Ingot",
-     "qty": 50
-    },
-    {
-     "name": "Crystal or Primal Crystal",
-     "qty": 50
-    },
-    {
-     "name": "Electronics",
-     "qty": 10
-    },
-    {
-     "name": "Obsidian",
-     "qty": 25
-    }
-   ]
-  }
- },
- {
   "key": "electronics",
   "name": "Electronics",
   "nameJa": "電子基板",
@@ -21031,6 +21015,26 @@
   "blueprint": null
  },
  {
+  "key": "enigmasauregg",
+  "name": "Enigmasaur Egg",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Eggs",
+  "stackSize": 100,
+  "weight": null,
+  "blueprint": null,
+  "consumable": {
+   "addsFood": 80,
+   "addsWater": null,
+   "addsHealth": 80,
+   "addsStamina": 80,
+   "addsTorpor": null,
+   "spoilsInSec": 691200,
+   "cookingTimeSec": null
+  }
+ },
+ {
   "key": "enigmasaursaddle",
   "name": "Enigmasaur Saddle",
   "nameJa": null,
@@ -21444,6 +21448,17 @@
    "spoilsInSec": 691200,
    "cookingTimeSec": null
   }
+ },
+ {
+  "key": "eyepatchskin",
+  "name": "Eye Patch Skin",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": null,
+  "stackSize": null,
+  "weight": null,
+  "blueprint": null
  },
  {
   "key": "fabricatedcrossbow",
@@ -48050,6 +48065,17 @@
   }
  },
  {
+  "key": "peglegskin",
+  "name": "Peg Leg Skin",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": null,
+  "stackSize": null,
+  "weight": null,
+  "blueprint": null
+ },
+ {
   "key": "pegomastaxegg",
   "name": "Pegomastax Egg",
   "nameJa": "ペゴマスタクスの卵",
@@ -48509,6 +48535,17 @@
     }
    ]
   }
+ },
+ {
+  "key": "piratecutlassskin",
+  "name": "Pirate Cutlass Skin",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": null,
+  "stackSize": null,
+  "weight": null,
+  "blueprint": null
  },
  {
   "key": "pitchforkprimitiveplus",
@@ -53180,7 +53217,7 @@
   "category": "Structures",
   "stackSize": 100,
   "weight": 4,
-  "blueprint": "\"Blueprint'Blueprint/Game/Packs/Frontier/Structures/SaloonChair/ PrimalltemStructure_Furniture_SaloonChair.PrimalltemStructure_Furniture_SaloonChair'\"",
+  "blueprint": "\"Blueprint'/Game/Packs/Frontier/Structures/SaloonChair/PrimalltemStructure_Furniture_SaloonChair.PrimalltemStructure_Furniture_SaloonChair'\"",
   "crafting": {
    "category": "Structures",
    "requiredLevel": 20,
@@ -53246,7 +53283,7 @@
   "category": "Structures",
   "stackSize": 100,
   "weight": 4,
-  "blueprint": "\"Blueprint'/Game/Pac ks/Frontier/Structures/SaloonTable/Prima lItemStructure_Furniture_SaloonTable.Pri malItemStructure_Furniture_SaloonTable'\"",
+  "blueprint": "\"Blueprint'/Game/Packs/Frontier/Structures/SaloonTable/PrimalItemStructure_Furniture_SaloonTable.Pri malItemStructure_Furniture_SaloonTable'\"",
   "crafting": {
    "category": "Structures",
    "requiredLevel": 20,
@@ -54351,6 +54388,17 @@
     }
    ]
   }
+ },
+ {
+  "key": "scurvyskullmaskskin",
+  "name": "Scurvy Skull Mask Skin",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Skins",
+  "stackSize": 1,
+  "weight": 0,
+  "blueprint": null
  },
  {
   "key": "seadragonsoup",
@@ -59729,6 +59777,40 @@
   }
  },
  {
+  "key": "stoneladder",
+  "name": "Stone Ladder",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Stone",
+  "stackSize": 100,
+  "weight": 4,
+  "blueprint": null,
+  "crafting": {
+   "category": "Stone",
+   "requiredLevel": null,
+   "engramPoints": null,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Inventory"
+   ],
+   "ingredients": [
+    {
+     "name": "Stone",
+     "qty": 15
+    },
+    {
+     "name": "Fiber",
+     "qty": 10
+    },
+    {
+     "name": "Thatch",
+     "qty": 10
+    }
+   ]
+  }
+ },
+ {
   "key": "stonepick",
   "name": "Stone Pick",
   "nameJa": "石のピッケル",
@@ -60596,7 +60678,7 @@
   "category": "Structures",
   "stackSize": 100,
   "weight": 4,
-  "blueprint": "\"Blueprint'/Game/Pac ks/Frontier/Structures/SaloonStool/Prima LItemStructure_SaloonStool.PrimalItemstr ucture _SaloonStool'\"",
+  "blueprint": "\"Blueprint'/Game/Packs/Frontier/Structures/SaloonStool/PrimalItemStructure_SaloonStool.PrimalItemStructure_SaloonStool'\"",
   "crafting": {
    "category": "Structures",
    "requiredLevel": 20,
@@ -61503,6 +61585,48 @@
     {
      "name": "Cementing Paste or Achatina Paste",
      "qty": 500
+    }
+   ]
+  }
+ },
+ {
+  "key": "tekbunkermodule",
+  "name": "Tek Bunker Module",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Tek",
+  "stackSize": null,
+  "weight": 0.5,
+  "blueprint": "\"Blueprint'/Game/LostColony/Structures/TekBunker/Modules/PrimalItem_LostColony_BunkerModule.PrimalItem_LostColony_BunkerModule''\"",
+  "crafting": {
+   "category": "Tek",
+   "requiredLevel": 80,
+   "engramPoints": null,
+   "craftingTimeSec": 5,
+   "craftedIn": [
+    "Tek Bunker"
+   ],
+   "ingredients": [
+    {
+     "name": "Metal Ingot or Scrap Metal Ingot",
+     "qty": 300
+    },
+    {
+     "name": "Polymer, Organic Polymer, or Corrupted Nodule",
+     "qty": 200
+    },
+    {
+     "name": "Element or Red Element",
+     "qty": 2
+    },
+    {
+     "name": "Black Pearl",
+     "qty": 30
+    },
+    {
+     "name": "Electronics",
+     "qty": 100
     }
    ]
   }
@@ -64742,6 +64866,40 @@
   }
  },
  {
+  "key": "thatchfencefoundation",
+  "name": "Thatch Fence Foundation",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": 135,
+  "category": "Thatch",
+  "stackSize": 100,
+  "weight": 4,
+  "blueprint": null,
+  "crafting": {
+   "category": "Thatch",
+   "requiredLevel": 5,
+   "engramPoints": 3,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Inventory"
+   ],
+   "ingredients": [
+    {
+     "name": "Wood or Fungal Wood",
+     "qty": 4
+    },
+    {
+     "name": "Thatch",
+     "qty": 15
+    },
+    {
+     "name": "Fiber",
+     "qty": 10
+    }
+   ]
+  }
+ },
+ {
   "key": "thatchfoundation",
   "name": "Thatch Foundation",
   "nameJa": "わらの土台",
@@ -64771,6 +64929,240 @@
     {
      "name": "Fiber",
      "qty": 15
+    }
+   ]
+  }
+ },
+ {
+  "key": "thatchladder",
+  "name": "Thatch Ladder",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Thatch",
+  "stackSize": 100,
+  "weight": 4,
+  "blueprint": null,
+  "crafting": {
+   "category": "Thatch",
+   "requiredLevel": 4,
+   "engramPoints": 3,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Inventory"
+   ],
+   "ingredients": [
+    {
+     "name": "Thatch",
+     "qty": 7
+    },
+    {
+     "name": "Fiber",
+     "qty": 4
+    }
+   ]
+  }
+ },
+ {
+  "key": "thatchpillar",
+  "name": "Thatch Pillar",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Thatch",
+  "stackSize": 100,
+  "weight": 4,
+  "blueprint": null,
+  "crafting": {
+   "category": "Thatch",
+   "requiredLevel": 4,
+   "engramPoints": 3,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Inventory"
+   ],
+   "ingredients": [
+    {
+     "name": "Wood or Fungal Wood",
+     "qty": 2
+    },
+    {
+     "name": "Thatch",
+     "qty": 10
+    },
+    {
+     "name": "Fiber",
+     "qty": 7
+    }
+   ]
+  }
+ },
+ {
+  "key": "thatchrailing",
+  "name": "Thatch Railing",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Thatch",
+  "stackSize": 100,
+  "weight": 4,
+  "blueprint": null,
+  "crafting": {
+   "category": "Thatch",
+   "requiredLevel": 6,
+   "engramPoints": 3,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Inventory"
+   ],
+   "ingredients": [
+    {
+     "name": "Wood or Fungal Wood",
+     "qty": 2
+    },
+    {
+     "name": "Thatch",
+     "qty": 10
+    },
+    {
+     "name": "Fiber",
+     "qty": 7
+    }
+   ]
+  }
+ },
+ {
+  "key": "thatchstairs",
+  "name": "Thatch Stairs",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Thatch",
+  "stackSize": 100,
+  "weight": 4,
+  "blueprint": null,
+  "crafting": {
+   "category": "Thatch",
+   "requiredLevel": null,
+   "engramPoints": null,
+   "craftingTimeSec": 5,
+   "craftedIn": [
+    "Inventory"
+   ],
+   "ingredients": [
+    {
+     "name": "Fiber",
+     "qty": 10
+    },
+    {
+     "name": "Thatch",
+     "qty": 15
+    },
+    {
+     "name": "Wood or Fungal Wood",
+     "qty": 4
+    }
+   ]
+  }
+ },
+ {
+  "key": "thatchtriangleceiling",
+  "name": "Thatch Triangle Ceiling",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Thatch",
+  "stackSize": 100,
+  "weight": 2,
+  "blueprint": null,
+  "crafting": {
+   "category": "Thatch",
+   "requiredLevel": 4,
+   "engramPoints": 3,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Inventory"
+   ],
+   "ingredients": [
+    {
+     "name": "Fiber",
+     "qty": 10
+    },
+    {
+     "name": "Thatch",
+     "qty": 15
+    },
+    {
+     "name": "Wood or Fungal Wood",
+     "qty": 4
+    }
+   ]
+  }
+ },
+ {
+  "key": "thatchtrianglefoundation",
+  "name": "Thatch Triangle Foundation",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Thatch",
+  "stackSize": 100,
+  "weight": 2,
+  "blueprint": null,
+  "crafting": {
+   "category": "Thatch",
+   "requiredLevel": 4,
+   "engramPoints": 3,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Inventory"
+   ],
+   "ingredients": [
+    {
+     "name": "Fiber",
+     "qty": 15
+    },
+    {
+     "name": "Thatch",
+     "qty": 20
+    },
+    {
+     "name": "Wood or Fungal Wood",
+     "qty": 6
+    }
+   ]
+  }
+ },
+ {
+  "key": "thatchtriangleroof",
+  "name": "Thatch Triangle Roof",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Thatch",
+  "stackSize": 100,
+  "weight": 4,
+  "blueprint": null,
+  "crafting": {
+   "category": "Thatch",
+   "requiredLevel": 5,
+   "engramPoints": 2,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Inventory"
+   ],
+   "ingredients": [
+    {
+     "name": "Fiber",
+     "qty": 7
+    },
+    {
+     "name": "Thatch",
+     "qty": 15
+    },
+    {
+     "name": "Wood or Fungal Wood",
+     "qty": 4
     }
    ]
   }
@@ -65831,7 +66223,7 @@
   "category": "Structures",
   "stackSize": 1,
   "weight": 4,
-  "blueprint": "\"Blueprint'/Game/Packs/Frontier/Structures/TownBell/PrimalltemStructure_TownBell.PrimalltemStructure_TownBell'\"",
+  "blueprint": "\"Blueprint'/Game/Packs/Frontier/Structures/TownBell/PrimalItemStructure_TownBell.PrimalItemStructure_TownBell'\"",
   "crafting": {
    "category": "Structures",
    "requiredLevel": 28,
@@ -65998,7 +66390,7 @@
   "category": "Vehicles",
   "stackSize": 1,
   "weight": 500,
-  "blueprint": "\"Blueprint'/Game/PrimalEarth/Vehicles/Train/PrimalItemTrainEngine.PrimalItemTrainEngine'\"",
+  "blueprint": "\"Blueprint'/Game/Packs/Frontier/Dinos/Train/PrimalItem_TrainEngine.PrimalItem_TrainEngine'\"",
   "crafting": {
    "category": "Vehicles",
    "requiredLevel": 43,
@@ -66040,7 +66432,7 @@
   "category": "Structures",
   "stackSize": 1,
   "weight": 4,
-  "blueprint": "\"Blueprint'/Game/Packs/Frontier/Structures/TrainCarts/Primalltem_TrainCar_Platform.Primalltem_TrainCar_Platform'\"",
+  "blueprint": "\"Blueprint'/Game/Packs/Frontier/Structures/TrainCarts/PrimalItem_TrainCar_Platform.PrimalItem_TrainCar_Platform'\"",
   "crafting": {
    "category": "Structures",
    "requiredLevel": 43,
@@ -69206,7 +69598,7 @@
   "category": "Irrigation",
   "stackSize": 20,
   "weight": 4,
-  "blueprint": null,
+  "blueprint": "\"Blueprint'/Game/Packs/Frontier/Structures/WaterReservoir/PrimalItemStructure_WaterTank_Large.PrimalItemStructure_WaterTank_Large'\"",
   "crafting": {
    "category": "Irrigation",
    "requiredLevel": 53,

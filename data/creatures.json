@@ -28342,6 +28342,36 @@
   }
  },
  {
+  "key": "spiritdirewolfspiritdirebear",
+  "name": "Spirit Direwolf & Spirit Dire Bear",
+  "nameJa": null,
+  "origin": "asa",
+  "entityId": null,
+  "group": "Bosses",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "tameable": false,
+  "breedable": false,
+  "rideable": false,
+  "saddle": null,
+  "saddleLevel": null,
+  "wildMaps": null,
+  "breeding": null,
+  "taming": null,
+  "stats": null,
+  "statsRaw": null,
+  "growth": null,
+  "ja": null,
+  "sources": {
+   "breeding": null,
+   "taming": null,
+   "stats": null,
+   "wildMaps": null,
+   "ja": null,
+   "nameJa": null
+  }
+ },
+ {
   "key": "stegosaurus",
   "name": "Stegosaurus",
   "nameJa": "ステゴサウルス",
