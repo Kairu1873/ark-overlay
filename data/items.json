@@ -28311,6 +28311,49 @@
   }
  },
  {
+  "key": "harvestlines",
+  "name": "Harvest Lines",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Ammunition",
+  "stackSize": 100,
+  "weight": 20,
+  "blueprint": "\"Blueprint'/Game/Packs/TidesOfFortune/CoreBlueprints/Items/PrimalItemAmmo_CannonBall_ToF_HarvestLines.PrimalItemAmmo_CannonBall_ToF_HarvestLines'\"",
+  "crafting": {
+   "category": "Ammunition",
+   "requiredLevel": null,
+   "engramPoints": null,
+   "craftingTimeSec": 1,
+   "craftedIn": [
+    "Smithy",
+    "Argentavis Saddle",
+    "Castoroides Saddle",
+    "Thorny Dragon Saddle",
+    "Helicoprion Saddle",
+    "Tek Replicator"
+   ],
+   "ingredients": [
+    {
+     "name": "Gunpowder",
+     "qty": 30
+    },
+    {
+     "name": "Metal Ingot or Scrap Metal Ingot",
+     "qty": 80
+    },
+    {
+     "name": "Obsidian",
+     "qty": 4
+    },
+    {
+     "name": "Cementing Paste or Achatina Paste",
+     "qty": 20
+    }
+   ]
+  }
+ },
+ {
   "key": "hattipemote",
   "name": "Hat Tip Emote",
   "nameJa": null,
@@ -31657,6 +31700,32 @@
    "rarity": "Common",
    "renewable": true,
    "refineable": false
+  }
+ },
+ {
+  "key": "khoronsaddle",
+  "name": "Khoron Saddle",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Saddles",
+  "stackSize": 1,
+  "weight": 20,
+  "blueprint": null,
+  "crafting": {
+   "category": "Saddles",
+   "requiredLevel": null,
+   "engramPoints": null,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Smithy",
+    "Argentavis Saddle",
+    "Castoroides Saddle",
+    "Thorny Dragon Saddle",
+    "Helicoprion Saddle",
+    "Tek Replicator"
+   ],
+   "ingredients": null
   }
  },
  {
@@ -55266,6 +55335,32 @@
   }
  },
  {
+  "key": "silvanorsaddle",
+  "name": "Silvanor Saddle",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Saddles",
+  "stackSize": 1,
+  "weight": 20,
+  "blueprint": null,
+  "crafting": {
+   "category": "Saddles",
+   "requiredLevel": null,
+   "engramPoints": null,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Smithy",
+    "Argentavis Saddle",
+    "Castoroides Saddle",
+    "Thorny Dragon Saddle",
+    "Helicoprion Saddle",
+    "Tek Replicator"
+   ],
+   "ingredients": null
+  }
+ },
+ {
   "key": "silvercoloring",
   "name": "Silver Coloring",
   "nameJa": "銀色の染料",
@@ -69110,6 +69205,32 @@
   "weight": 0.1,
   "blueprint": "\"Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Consumables/BaseBPs/PrimalItemConsumable_UnlockHair_Head_Viking.PrimalItemConsumable_UnlockHair_Head_Viking'\"",
   "consumable": null
+ },
+ {
+  "key": "vitryonsaddle",
+  "name": "Vitryon Saddle",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Saddles",
+  "stackSize": 1,
+  "weight": 20,
+  "blueprint": null,
+  "crafting": {
+   "category": "Saddles",
+   "requiredLevel": null,
+   "engramPoints": null,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Smithy",
+    "Argentavis Saddle",
+    "Castoroides Saddle",
+    "Thorny Dragon Saddle",
+    "Helicoprion Saddle",
+    "Tek Replicator"
+   ],
+   "ingredients": null
+  }
  },
  {
   "key": "voidwyrmegg",

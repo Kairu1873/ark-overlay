@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T09:10:31.663Z",
+ "generatedAt": "2026-12-08T06:43:45.706Z",
  "license": {
   "name": "Creative Commons Attribution-Non-Commercial-ShareAlike 4.0 License",
   "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
@@ -7,8 +7,8 @@
  "sources": {
   "ark.wiki.gg": {
    "cargo": {
-    "creatures": 1044,
-    "items": 2711
+    "creatures": 1091,
+    "items": 2715
    },
    "modules": {
     "Module:TamingTable/creatures": {
@@ -49,7 +49,7 @@
  },
  "counts": {
   "creatures": 213,
-  "items": 2684
+  "items": 2688
  },
  "conflicts": [
   {
