@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T06:43:45.706Z",
+ "generatedAt": "2026-12-15T14:30:01.093Z",
  "license": {
   "name": "Creative Commons Attribution-Non-Commercial-ShareAlike 4.0 License",
   "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
@@ -7,8 +7,8 @@
  "sources": {
   "ark.wiki.gg": {
    "cargo": {
-    "creatures": 1091,
-    "items": 2715
+    "creatures": 1160,
+    "items": 2740
    },
    "modules": {
     "Module:TamingTable/creatures": {
@@ -41,15 +41,15 @@
    "stats": 183
   },
   "wikiwiki.jp/arksa": {
-   "creatures": 167,
-   "breedingTimes": 120,
+   "creatures": 176,
+   "breedingTimes": 121,
    "filledGaps": 35,
    "skipped": false
   }
  },
  "counts": {
-  "creatures": 213,
-  "items": 2688
+  "creatures": 224,
+  "items": 2713
  },
  "conflicts": [
   {

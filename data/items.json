@@ -19470,6 +19470,53 @@
   "blueprint": "\"Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Trophies/PrimalItemTrophy_Dragon.PrimalItemTrophy_Dragon'\""
  },
  {
+  "key": "dragontopialights",
+  "name": "Dragontopia Lights",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Structures",
+  "stackSize": 100,
+  "weight": 4,
+  "blueprint": null,
+  "crafting": {
+   "category": "Structures",
+   "requiredLevel": 48,
+   "engramPoints": 10,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Fabricator",
+    "Tek Replicator",
+    "Exo-Mek"
+   ],
+   "ingredients": [
+    {
+     "name": "Metal Ingot or Scrap Metal Ingot",
+     "qty": 10
+    },
+    {
+     "name": "Crystal or Primal Crystal",
+     "qty": 8
+    },
+    {
+     "name": "Electronics",
+     "qty": 1
+    }
+   ]
+  }
+ },
+ {
+  "key": "dragontopiastructuresskin",
+  "name": "Dragontopia Structures Skin",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Skins",
+  "stackSize": 1,
+  "weight": 0,
+  "blueprint": "\"Blueprint'/Game/Packs/Dragontopia/Structures/Skins/Tileset/PrimalItemStructureSkin_Dragontopia_Tileset.PrimalItemStructureSkin_Dragontopia_Tileset'\""
+ },
+ {
   "key": "drakeclaw",
   "name": "Drake Claw",
   "nameJa": null,
@@ -19546,6 +19593,65 @@
     {
      "name": "Ectoplasm (Drakeling)",
      "qty": 1
+    }
+   ]
+  }
+ },
+ {
+  "key": "drathorakplatformsaddle",
+  "name": "Drathorak Platform Saddle",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Platform Saddles",
+  "stackSize": 1,
+  "weight": 20,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/TitanDragon/Saddle/PrimalItemArmor_TitanDragonSaddle_Platform.PrimalItemArmor_TitanDragonSaddle_Platform'\"",
+  "crafting": {
+   "category": "Platform Saddles",
+   "requiredLevel": 97,
+   "engramPoints": 80,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Smithy",
+    "Argentavis Saddle",
+    "Castoroides Saddle",
+    "Thorny Dragon Saddle",
+    "Helicoprion Saddle",
+    "Tek Replicator"
+   ],
+   "ingredients": [
+    {
+     "name": "Element Alchemy Crystal",
+     "qty": 75
+    },
+    {
+     "name": "Glacier Alchemy Crystal",
+     "qty": 50
+    },
+    {
+     "name": "Grass Alchemy Crystal",
+     "qty": 50
+    },
+    {
+     "name": "Metal Ingot or Scrap Metal Ingot",
+     "qty": 220
+    },
+    {
+     "name": "Silica Pearls or Silicate",
+     "qty": 200
+    },
+    {
+     "name": "Stone",
+     "qty": 350
+    },
+    {
+     "name": "Volcano Alchemy Crystal",
+     "qty": 50
+    },
+    {
+     "name": "Electric Alchemy Crystal",
+     "qty": 50
     }
    ]
   }
@@ -25194,26 +25300,46 @@
    ],
    "ingredients": [
     {
-     "name": "Hide",
-     "qty": 220
-    },
-    {
      "name": "Fiber",
-     "qty": 450
+     "qty": 400
     },
     {
-     "name": "Wood or Fungal Wood",
-     "qty": 125
+     "name": "Gold Ingot",
+     "qty": 90
     },
     {
-     "name": "Thatch",
-     "qty": 85
+     "name": "Hide",
+     "qty": 600
     },
     {
      "name": "Metal Ingot or Scrap Metal Ingot",
-     "qty": 85
+     "qty": 250
+    },
+    {
+     "name": "Wood or Fungal Wood",
+     "qty": 150
+    },
+    {
+     "name": "Cementing Paste or Achatina Paste",
+     "qty": 100
     }
    ]
+  }
+ },
+ {
+  "key": "gargantarscales",
+  "name": "Gargantar Scales",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Resources",
+  "stackSize": 200,
+  "weight": 0.01,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/CoreBlueprints/Resources/PrimalItemResource_GargantarScale.PrimalItemResource_GargantarScale'\"",
+  "resource": {
+   "rarity": null,
+   "renewable": true,
+   "refineable": false
   }
  },
  {
@@ -26641,6 +26767,56 @@
   "weight": 0.1,
   "blueprint": "\"Blueprint'/Game/PrimalEarth/CoreBlueprints/Items/Consumables/BaseBPs/PrimalItemConsumable_UnlockHair_Facial_Goatee.PrimalItemConsumable_UnlockHair_Facial_Goatee'\"",
   "consumable": null
+ },
+ {
+  "key": "goldingot",
+  "name": "Gold Ingot",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Resources",
+  "stackSize": 300,
+  "weight": 1,
+  "blueprint": null,
+  "crafting": {
+   "category": "Resources",
+   "requiredLevel": null,
+   "engramPoints": null,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Refining Forge",
+    "Industrial Forge",
+    "Phoenix",
+    "Magmasaur"
+   ],
+   "ingredients": [
+    {
+     "name": "Gold Ore",
+     "qty": 2
+    }
+   ]
+  },
+  "resource": {
+   "rarity": "Rare",
+   "renewable": true,
+   "refineable": false
+  }
+ },
+ {
+  "key": "goldore",
+  "name": "Gold Ore",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Resources",
+  "stackSize": 300,
+  "weight": 1,
+  "blueprint": null,
+  "resource": {
+   "rarity": "Rare",
+   "renewable": true,
+   "refineable": true
+  }
  },
  {
   "key": "goldenhesperornisegg",
@@ -31703,6 +31879,42 @@
   }
  },
  {
+  "key": "khoronegg",
+  "name": "Khoron Egg",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Eggs",
+  "stackSize": 100,
+  "weight": 50,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/Hydra/Egg/PrimalItemConsumable_Egg_Draco_Oblong_Hydra_Fertilized.PrimalItemConsumable_Egg_Draco_Oblong_Hydra_Fertilized'\"",
+  "consumable": {
+   "addsFood": null,
+   "addsWater": null,
+   "addsHealth": null,
+   "addsStamina": null,
+   "addsTorpor": null,
+   "spoilsInSec": 691200,
+   "cookingTimeSec": null
+  }
+ },
+ {
+  "key": "khoronquartzscales",
+  "name": "Khoron Quartz Scales",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Resources",
+  "stackSize": 200,
+  "weight": 0.01,
+  "blueprint": null,
+  "resource": {
+   "rarity": null,
+   "renewable": true,
+   "refineable": false
+  }
+ },
+ {
   "key": "khoronsaddle",
   "name": "Khoron Saddle",
   "nameJa": null,
@@ -31711,11 +31923,11 @@
   "category": "Saddles",
   "stackSize": 1,
   "weight": 20,
-  "blueprint": null,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/Hydra/Saddle/PrimalItemArmor_Hydra2Saddle.PrimalItemArmor_Hydra2Saddle'\"",
   "crafting": {
    "category": "Saddles",
-   "requiredLevel": null,
-   "engramPoints": null,
+   "requiredLevel": 68,
+   "engramPoints": 16,
    "craftingTimeSec": null,
    "craftedIn": [
     "Smithy",
@@ -31725,7 +31937,48 @@
     "Helicoprion Saddle",
     "Tek Replicator"
    ],
-   "ingredients": null
+   "ingredients": [
+    {
+     "name": "Fiber",
+     "qty": 450
+    },
+    {
+     "name": "Gold Ingot",
+     "qty": 100
+    },
+    {
+     "name": "Hide",
+     "qty": 650
+    },
+    {
+     "name": "Metal Ingot or Scrap Metal Ingot",
+     "qty": 300
+    },
+    {
+     "name": "Silica Pearls or Silicate",
+     "qty": 75
+    },
+    {
+     "name": "Cementing Paste or Achatina Paste",
+     "qty": 100
+    }
+   ]
+  }
+ },
+ {
+  "key": "khorontoxicscales",
+  "name": "Khoron Toxic Scales",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Resources",
+  "stackSize": 200,
+  "weight": 0.01,
+  "blueprint": null,
+  "resource": {
+   "rarity": null,
+   "renewable": true,
+   "refineable": false
   }
  },
  {
@@ -36005,26 +36258,34 @@
    "ingredients": [
     {
      "name": "Fiber",
-     "qty": 150
+     "qty": 450
+    },
+    {
+     "name": "Gold Ingot",
+     "qty": 100
     },
     {
      "name": "Hide",
-     "qty": 220
+     "qty": 550
     },
     {
      "name": "Metal Ingot or Scrap Metal Ingot",
-     "qty": 40
+     "qty": 260
     },
     {
      "name": "Silica Pearls or Silicate",
-     "qty": 60
+     "qty": 100
+    },
+    {
+     "name": "Crystal or Primal Crystal",
+     "qty": 120
     }
    ]
   }
  },
  {
-  "key": "luminascale",
-  "name": "Lumina Scale",
+  "key": "luminascales",
+  "name": "Lumina Scales",
   "nameJa": null,
   "nameJaSource": null,
   "itemId": null,
@@ -45603,6 +45864,89 @@
   }
  },
  {
+  "key": "nanuqoegg",
+  "name": "Nanuqo Egg",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Eggs",
+  "stackSize": 100,
+  "weight": 50,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/Classic/Ice/Egg/PrimalItemConsumable_Egg_Draco_Classic_Ice_Fertilized.PrimalItemConsumable_Egg_Draco_Classic_Ice_Fertilized'\"",
+  "consumable": {
+   "addsFood": null,
+   "addsWater": null,
+   "addsHealth": null,
+   "addsStamina": null,
+   "addsTorpor": null,
+   "spoilsInSec": 691200,
+   "cookingTimeSec": null
+  }
+ },
+ {
+  "key": "nanuqosaddle",
+  "name": "Nanuqo Saddle",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Saddles",
+  "stackSize": 1,
+  "weight": 20,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/Classic/Ice/Saddle/PrimalItemArmor_ClassicDragon_IceSaddle.PrimalItemArmor_ClassicDragon_IceSaddle'\"",
+  "crafting": {
+   "category": "Saddles",
+   "requiredLevel": 52,
+   "engramPoints": 16,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Smithy",
+    "Argentavis Saddle",
+    "Castoroides Saddle",
+    "Thorny Dragon Saddle",
+    "Helicoprion Saddle",
+    "Tek Replicator"
+   ],
+   "ingredients": [
+    {
+     "name": "Gold ingot",
+     "qty": 45
+    },
+    {
+     "name": "Hide",
+     "qty": 320
+    },
+    {
+     "name": "Metal Ingot or Scrap Metal Ingot",
+     "qty": 90
+    },
+    {
+     "name": "Silica Pearls or Silicate",
+     "qty": 40
+    },
+    {
+     "name": "Fiber",
+     "qty": 240
+    }
+   ]
+  }
+ },
+ {
+  "key": "nanuqoscales",
+  "name": "Nanuqo Scales",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Resources",
+  "stackSize": 200,
+  "weight": 0.01,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/CoreBlueprints/Resources/PrimalItemResource_NanuqoScale.PrimalItemResource_NanuqoScale'\"",
+  "resource": {
+   "rarity": null,
+   "renewable": true,
+   "refineable": false
+  }
+ },
+ {
   "key": "narcoberry",
   "name": "Narcoberry",
   "nameJa": "ナルコベリー",
@@ -50195,6 +50539,172 @@
   "stackSize": 1,
   "weight": 0.5,
   "blueprint": "\"Blueprint'/Game/Abyss/CoreBlueprints/Items/Trophies/PrimalItemTrophy_Pygocentrus.PrimalItemTrophy_Pygocentrus'\""
+ },
+ {
+  "key": "pyraxusegg",
+  "name": "Pyraxus Egg",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Eggs",
+  "stackSize": 100,
+  "weight": 50,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/Classic/Fire/Egg/PrimalItemConsumable_Egg_Draco_Classic_Fire_Fertilized.PrimalItemConsumable_Egg_Draco_Classic_Fire_Fertilized'\"",
+  "consumable": {
+   "addsFood": null,
+   "addsWater": null,
+   "addsHealth": null,
+   "addsStamina": null,
+   "addsTorpor": null,
+   "spoilsInSec": 691200,
+   "cookingTimeSec": null
+  }
+ },
+ {
+  "key": "pyraxussaddle",
+  "name": "Pyraxus Saddle",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Saddles",
+  "stackSize": 1,
+  "weight": 20,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/Classic/Fire/Saddle/PrimalItemArmor_ClassicDragon_FireSaddle.PrimalItemArmor_ClassicDragon_FireSaddle'\"",
+  "crafting": {
+   "category": "Saddles",
+   "requiredLevel": 52,
+   "engramPoints": 16,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Smithy",
+    "Argentavis Saddle",
+    "Castoroides Saddle",
+    "Thorny Dragon Saddle",
+    "Helicoprion Saddle",
+    "Tek Replicator"
+   ],
+   "ingredients": [
+    {
+     "name": "Fiber",
+     "qty": 220
+    },
+    {
+     "name": "Gold Ingot",
+     "qty": 40
+    },
+    {
+     "name": "Hide",
+     "qty": 350
+    },
+    {
+     "name": "Metal Ingot or Scrap Metal Ingot",
+     "qty": 90
+    },
+    {
+     "name": "Cementing Paste or Achatina Paste",
+     "qty": 30
+    }
+   ]
+  }
+ },
+ {
+  "key": "pyraxusscales",
+  "name": "Pyraxus Scales",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Resources",
+  "stackSize": 200,
+  "weight": 0.01,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/CoreBlueprints/Resources/PrimalItemResource_PyraxusScale.PrimalItemResource_PyraxusScale'\"",
+  "resource": {
+   "rarity": null,
+   "renewable": true,
+   "refineable": false
+  }
+ },
+ {
+  "key": "qilinegg",
+  "name": "Qilin Egg",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Eggs",
+  "stackSize": 100,
+  "weight": 50,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/Qilin/Eggs/PrimalItemConsumable_Egg_Draco_Fertilized_Qilin.PrimalItemConsumable_Egg_Draco_Fertilized_Qilin'\"",
+  "consumable": {
+   "addsFood": null,
+   "addsWater": null,
+   "addsHealth": null,
+   "addsStamina": null,
+   "addsTorpor": null,
+   "spoilsInSec": 691200,
+   "cookingTimeSec": null
+  }
+ },
+ {
+  "key": "qilinsaddle",
+  "name": "Qilin Saddle",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Saddles",
+  "stackSize": 1,
+  "weight": 20,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/Qilin/Saddle/PrimalItemArmor_QilinSaddle.PrimalItemArmor_QilinSaddle'\"",
+  "crafting": {
+   "category": "Saddles",
+   "requiredLevel": 52,
+   "engramPoints": 16,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Smithy",
+    "Argentavis Saddle",
+    "Castoroides Saddle",
+    "Thorny Dragon Saddle",
+    "Helicoprion Saddle",
+    "Tek Replicator"
+   ],
+   "ingredients": [
+    {
+     "name": "Fiber",
+     "qty": 120
+    },
+    {
+     "name": "Gold Ingot",
+     "qty": 20
+    },
+    {
+     "name": "Hide",
+     "qty": 180
+    },
+    {
+     "name": "Metal Ingot or Scrap Metal Ingot",
+     "qty": 35
+    },
+    {
+     "name": "Crystal or Primal Crystal",
+     "qty": 15
+    }
+   ]
+  }
+ },
+ {
+  "key": "qilinscales",
+  "name": "Qilin Scales",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Resources",
+  "stackSize": 200,
+  "weight": 0.01,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/CoreBlueprints/Resources/PrimalItemResource_QilinScale.PrimalItemResource_QilinScale'\"",
+  "resource": {
+   "rarity": null,
+   "renewable": true,
+   "refineable": false
+  }
  },
  {
   "key": "quetzplatformsaddle",
@@ -55335,6 +55845,26 @@
   }
  },
  {
+  "key": "silvanoregg",
+  "name": "Silvanor Egg",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Eggs",
+  "stackSize": 100,
+  "weight": 50,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/Classic/Grass/Egg/PrimalItemConsumable_Egg_Draco_Classic_Grass_Fertilized.PrimalItemConsumable_Egg_Draco_Classic_Grass_Fertilized'\"",
+  "consumable": {
+   "addsFood": null,
+   "addsWater": null,
+   "addsHealth": null,
+   "addsStamina": null,
+   "addsTorpor": null,
+   "spoilsInSec": 691200,
+   "cookingTimeSec": null
+  }
+ },
+ {
   "key": "silvanorsaddle",
   "name": "Silvanor Saddle",
   "nameJa": null,
@@ -55343,11 +55873,11 @@
   "category": "Saddles",
   "stackSize": 1,
   "weight": 20,
-  "blueprint": null,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/Classic/Grass/Saddle/PrimalItemArmor_ClassicDragon_GrassSaddle.PrimalItemArmor_ClassicDragon_GrassSaddle'\"",
   "crafting": {
    "category": "Saddles",
-   "requiredLevel": null,
-   "engramPoints": null,
+   "requiredLevel": 52,
+   "engramPoints": 16,
    "craftingTimeSec": null,
    "craftedIn": [
     "Smithy",
@@ -55357,7 +55887,44 @@
     "Helicoprion Saddle",
     "Tek Replicator"
    ],
-   "ingredients": null
+   "ingredients": [
+    {
+     "name": "Gold Ingot",
+     "qty": 25
+    },
+    {
+     "name": "Hide",
+     "qty": 200
+    },
+    {
+     "name": "Metal Ingot or Scrap Metal Ingot",
+     "qty": 45
+    },
+    {
+     "name": "Wood or Fungal Wood",
+     "qty": 40
+    },
+    {
+     "name": "Fiber",
+     "qty": 160
+    }
+   ]
+  }
+ },
+ {
+  "key": "silvanorscales",
+  "name": "Silvanor Scales",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Resources",
+  "stackSize": 200,
+  "weight": 0.01,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/CoreBlueprints/Resources/PrimalItemResource_SilvanorScale.PrimalItemResource_SilvanorScale'\"",
+  "resource": {
+   "rarity": null,
+   "renewable": true,
+   "refineable": false
   }
  },
  {
@@ -68218,26 +68785,34 @@
    "ingredients": [
     {
      "name": "Fiber",
-     "qty": 150
+     "qty": 400
+    },
+    {
+     "name": "Gold Ingot",
+     "qty": 100
     },
     {
      "name": "Hide",
-     "qty": 220
+     "qty": 600
     },
     {
      "name": "Metal Ingot or Scrap Metal Ingot",
-     "qty": 60
+     "qty": 260
     },
     {
-     "name": "Chitin, Keratin, or Shell Fragment",
-     "qty": 30
+     "name": "Polymer, Organic Polymer, or Corrupted Nodule",
+     "qty": 80
+    },
+    {
+     "name": "Cementing Paste or Achatina Paste",
+     "qty": 120
     }
    ]
   }
  },
  {
-  "key": "umbrascale",
-  "name": "Umbra Scale",
+  "key": "umbrascales",
+  "name": "Umbra Scales",
   "nameJa": null,
   "nameJaSource": null,
   "itemId": null,
@@ -69207,6 +69782,26 @@
   "consumable": null
  },
  {
+  "key": "vitryonegg",
+  "name": "Vitryon Egg",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Eggs",
+  "stackSize": 100,
+  "weight": 50,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/Classic/Crystal/Egg/PrimalItemConsumable_Egg_Draco_Classic_Crystal_Fertilized.PrimalItemConsumable_Egg_Draco_Classic_Crystal_Fertilized'\"",
+  "consumable": {
+   "addsFood": null,
+   "addsWater": null,
+   "addsHealth": null,
+   "addsStamina": null,
+   "addsTorpor": null,
+   "spoilsInSec": 691200,
+   "cookingTimeSec": null
+  }
+ },
+ {
   "key": "vitryonsaddle",
   "name": "Vitryon Saddle",
   "nameJa": null,
@@ -69215,11 +69810,11 @@
   "category": "Saddles",
   "stackSize": 1,
   "weight": 20,
-  "blueprint": null,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/Classic/Crystal/Saddle/PrimalItemArmor_ClassicDragon_CrystalSaddle.PrimalItemArmor_ClassicDragon_CrystalSaddle'\"",
   "crafting": {
    "category": "Saddles",
-   "requiredLevel": null,
-   "engramPoints": null,
+   "requiredLevel": 52,
+   "engramPoints": 16,
    "craftingTimeSec": null,
    "craftedIn": [
     "Smithy",
@@ -69229,7 +69824,48 @@
     "Helicoprion Saddle",
     "Tek Replicator"
    ],
-   "ingredients": null
+   "ingredients": [
+    {
+     "name": "Crystal or Primal Crystal",
+     "qty": 80
+    },
+    {
+     "name": "Fiber",
+     "qty": 300
+    },
+    {
+     "name": "Gold Ingot",
+     "qty": 65
+    },
+    {
+     "name": "Hide",
+     "qty": 450
+    },
+    {
+     "name": "Metal Ingot or Scrap Metal Ingot",
+     "qty": 160
+    },
+    {
+     "name": "Cementing Paste or Achatina Paste",
+     "qty": 40
+    }
+   ]
+  }
+ },
+ {
+  "key": "vitryonscales",
+  "name": "Vitryon Scales",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Resources",
+  "stackSize": 200,
+  "weight": 0.01,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/CoreBlueprints/Resources/PrimalItemResource_VitryonScale.PrimalItemResource_VitryonScale'\"",
+  "resource": {
+   "rarity": null,
+   "renewable": true,
+   "refineable": false
   }
  },
  {
@@ -72235,7 +72871,7 @@
   "category": "Eggs",
   "stackSize": 100,
   "weight": 50,
-  "blueprint": null,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/XWing/Egg/PrimalItemConsumable_Egg_Draco_Oblong_Xwing_Fertilized.PrimalItemConsumable_Egg_Draco_Oblong_Xwing_Fertilized'\"",
   "consumable": {
    "addsFood": null,
    "addsWater": null,
@@ -72244,6 +72880,53 @@
    "addsTorpor": null,
    "spoilsInSec": 691200,
    "cookingTimeSec": null
+  }
+ },
+ {
+  "key": "xeranoxsaddle",
+  "name": "Xeranox Saddle",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Saddles",
+  "stackSize": 1,
+  "weight": 20,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/XWing/Saddle/PrimalItemArmor_XWingSaddle.PrimalItemArmor_XWingSaddle'\"",
+  "crafting": {
+   "category": "Saddles",
+   "requiredLevel": 58,
+   "engramPoints": 16,
+   "craftingTimeSec": null,
+   "craftedIn": [
+    "Smithy",
+    "Argentavis Saddle",
+    "Castoroides Saddle",
+    "Thorny Dragon Saddle",
+    "Helicoprion Saddle",
+    "Tek Replicator"
+   ],
+   "ingredients": [
+    {
+     "name": "Fiber",
+     "qty": 120
+    },
+    {
+     "name": "Gold Ingot",
+     "qty": 20
+    },
+    {
+     "name": "Hide",
+     "qty": 180
+    },
+    {
+     "name": "Metal Ingot or Scrap Metal Ingot",
+     "qty": 35
+    },
+    {
+     "name": "Crystal or Primal Crystal",
+     "qty": 15
+    }
+   ]
   }
  },
  {
@@ -72824,6 +73507,42 @@
      "qty": 35
     }
    ]
+  }
+ },
+ {
+  "key": "zuffinegg",
+  "name": "Zuffin Egg",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Eggs",
+  "stackSize": 100,
+  "weight": 10,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/Dragons/Porcupine/Egg/PrimalItemConsumable_Egg_Draco_Porcupine_Fertilized.PrimalItemConsumable_Egg_Draco_Porcupine_Fertilized'\"",
+  "consumable": {
+   "addsFood": null,
+   "addsWater": null,
+   "addsHealth": null,
+   "addsStamina": null,
+   "addsTorpor": null,
+   "spoilsInSec": 691200,
+   "cookingTimeSec": null
+  }
+ },
+ {
+  "key": "zuffinscales",
+  "name": "Zuffin Scales",
+  "nameJa": null,
+  "nameJaSource": null,
+  "itemId": null,
+  "category": "Resources",
+  "stackSize": 200,
+  "weight": 0.01,
+  "blueprint": "\"Blueprint'/Game/Dragontopia/CoreBlueprints/Resources/PrimalItemResource_ZuffinScale.PrimalItemResource_ZuffinScale'\"",
+  "resource": {
+   "rarity": null,
+   "renewable": true,
+   "refineable": false
   }
  }
 ]

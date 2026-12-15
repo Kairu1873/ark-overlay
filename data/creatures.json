@@ -8943,6 +8943,40 @@
   }
  },
  {
+  "key": "drathorak",
+  "name": "Drathorak",
+  "nameJa": null,
+  "origin": "asa",
+  "entityId": "TitanDragon_Character_BP_C",
+  "group": "Bosses",
+  "diet": null,
+  "temperament": "Aggressive",
+  "tameable": true,
+  "breedable": false,
+  "rideable": true,
+  "saddle": null,
+  "saddleLevel": null,
+  "wildMaps": [
+   "Dragontopia"
+  ],
+  "breeding": null,
+  "taming": null,
+  "stats": null,
+  "statsRaw": null,
+  "growth": null,
+  "ja": {
+   "wildMaps": "Dragontopia"
+  },
+  "sources": {
+   "breeding": null,
+   "taming": null,
+   "stats": null,
+   "wildMaps": "ja",
+   "ja": "wikiwiki",
+   "nameJa": null
+  }
+ },
+ {
   "key": "dreadmare",
   "name": "Dreadmare",
   "nameJa": "ドレッドメア",
@@ -16136,6 +16170,49 @@
   }
  },
  {
+  "key": "khoron",
+  "name": "Khoron",
+  "nameJa": null,
+  "origin": "asa",
+  "entityId": "DracoHydra_Character_BP_C",
+  "group": "Reptiles",
+  "diet": "Carnivore",
+  "temperament": "Extremely Territorial",
+  "tameable": true,
+  "breedable": true,
+  "rideable": true,
+  "saddle": "Khoron Saddle",
+  "saddleLevel": 68,
+  "wildMaps": [
+   "Dragontopia"
+  ],
+  "breeding": null,
+  "taming": null,
+  "stats": {
+   "health": 1295,
+   "stamina": 800,
+   "oxygen": 150,
+   "food": 1800,
+   "weight": 400,
+   "torpor": 750,
+   "damage": 60,
+   "speed": 100
+  },
+  "statsRaw": null,
+  "growth": null,
+  "ja": {
+   "wildMaps": "Dragontopia"
+  },
+  "sources": {
+   "breeding": null,
+   "taming": null,
+   "stats": "cargo",
+   "wildMaps": "ja",
+   "ja": "wikiwiki",
+   "nameJa": null
+  }
+ },
+ {
   "key": "lamprey",
   "name": "Lamprey",
   "nameJa": "ヤツメウナギ",
@@ -16949,13 +17026,6 @@
   "saddle": "Lumina Saddle",
   "saddleLevel": 65,
   "wildMaps": [
-   "Scorched Earth",
-   "Extinction",
-   "Ragnarok",
-   "Valguero",
-   "The Center",
-   "Astraeos",
-   "Lost Colony",
    "Dragontopia"
   ],
   "breeding": {
@@ -17079,7 +17149,7 @@
    }
   },
   "ja": {
-   "wildMaps": "Dragontopia (Scorched Earth, Extinction, Lost Colony, The Center, Astraeos, Ragnarok, Valguero)",
+   "wildMaps": "Dragontopia",
    "saddleLevel": "-"
   },
   "sources": {
@@ -21603,6 +21673,49 @@
   }
  },
  {
+  "key": "nanuqo",
+  "name": "Nanuqo",
+  "nameJa": null,
+  "origin": "asa",
+  "entityId": "ClassicDragon_Ice_Character_BP_C",
+  "group": "Reptiles",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "tameable": true,
+  "breedable": true,
+  "rideable": true,
+  "saddle": "Nanuqo Saddle",
+  "saddleLevel": 52,
+  "wildMaps": [
+   "Dragontopia"
+  ],
+  "breeding": null,
+  "taming": null,
+  "stats": {
+   "health": 915,
+   "stamina": 750,
+   "oxygen": 150,
+   "food": 1650,
+   "weight": 575,
+   "torpor": 775,
+   "damage": 48,
+   "speed": 100
+  },
+  "statsRaw": null,
+  "growth": null,
+  "ja": {
+   "wildMaps": "Dragontopia"
+  },
+  "sources": {
+   "breeding": null,
+   "taming": null,
+   "stats": "cargo",
+   "wildMaps": "ja",
+   "ja": "wikiwiki",
+   "nameJa": null
+  }
+ },
+ {
   "key": "natrix",
   "name": "Natrix",
   "nameJa": "ヤマカガシ",
@@ -25294,6 +25407,49 @@
   }
  },
  {
+  "key": "pyraxus",
+  "name": "Pyraxus",
+  "nameJa": null,
+  "origin": "asa",
+  "entityId": "ClassicDragon_Fire_Character_BP_C",
+  "group": "Reptiles",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "tameable": true,
+  "breedable": true,
+  "rideable": true,
+  "saddle": "Pyraxus Saddle",
+  "saddleLevel": 52,
+  "wildMaps": [
+   "Dragontopia"
+  ],
+  "breeding": null,
+  "taming": null,
+  "stats": {
+   "health": 875,
+   "stamina": 775,
+   "oxygen": 225,
+   "food": 1650,
+   "weight": 515,
+   "torpor": 750,
+   "damage": 48,
+   "speed": 100
+  },
+  "statsRaw": null,
+  "growth": null,
+  "ja": {
+   "wildMaps": "Dragontopia"
+  },
+  "sources": {
+   "breeding": null,
+   "taming": null,
+   "stats": "cargo",
+   "wildMaps": "ja",
+   "ja": "wikiwiki",
+   "nameJa": null
+  }
+ },
+ {
   "key": "pyromane",
   "name": "Pyromane",
   "nameJa": "パイロメイン",
@@ -25454,6 +25610,49 @@
    "wildMaps": "ja",
    "ja": "wikiwiki",
    "nameJa": "manual"
+  }
+ },
+ {
+  "key": "qilin",
+  "name": "Qilin",
+  "nameJa": null,
+  "origin": "asa",
+  "entityId": "Qilin_Character_BP_C",
+  "group": "Mammals",
+  "diet": "Herbivore",
+  "temperament": "Docile",
+  "tameable": true,
+  "breedable": true,
+  "rideable": true,
+  "saddle": "Qilin Saddle",
+  "saddleLevel": 52,
+  "wildMaps": [
+   "Dragontopia"
+  ],
+  "breeding": null,
+  "taming": null,
+  "stats": {
+   "health": 700,
+   "stamina": 560,
+   "oxygen": 150,
+   "food": 1800,
+   "weight": 400,
+   "torpor": 750,
+   "damage": 35,
+   "speed": 100
+  },
+  "statsRaw": null,
+  "growth": null,
+  "ja": {
+   "wildMaps": "Dragontopia"
+  },
+  "sources": {
+   "breeding": null,
+   "taming": null,
+   "stats": "cargo",
+   "wildMaps": "ja",
+   "ja": "wikiwiki",
+   "nameJa": null
   }
  },
  {
@@ -27450,7 +27649,7 @@
   "nameJa": "シャドウメイン",
   "origin": "ase",
   "entityId": "LionfishLion_Character_BP_C",
-  "group": "Fish",
+  "group": "Mammals",
   "diet": "Carnivore",
   "temperament": "Aggressive",
   "tameable": true,
@@ -27972,6 +28171,49 @@
    "wildMaps": "cargo+ja",
    "ja": "wikiwiki",
    "nameJa": "arkja"
+  }
+ },
+ {
+  "key": "silvanor",
+  "name": "Silvanor",
+  "nameJa": null,
+  "origin": "asa",
+  "entityId": "ClassicDragon_Grass_Character_BP_C",
+  "group": "Reptiles",
+  "diet": "Herbivore",
+  "temperament": "Neutral",
+  "tameable": true,
+  "breedable": true,
+  "rideable": true,
+  "saddle": "Silvanor Saddle",
+  "saddleLevel": 52,
+  "wildMaps": [
+   "Dragontopia"
+  ],
+  "breeding": null,
+  "taming": null,
+  "stats": {
+   "health": 905,
+   "stamina": 750,
+   "oxygen": 185,
+   "food": 1600,
+   "weight": 575,
+   "torpor": 775,
+   "damage": 48,
+   "speed": 100
+  },
+  "statsRaw": null,
+  "growth": null,
+  "ja": {
+   "wildMaps": "Dragontopia"
+  },
+  "sources": {
+   "breeding": null,
+   "taming": null,
+   "stats": "cargo",
+   "wildMaps": "ja",
+   "ja": "wikiwiki",
+   "nameJa": null
   }
  },
  {
@@ -28556,6 +28798,66 @@
   }
  },
  {
+  "key": "stoneconstruct",
+  "name": "Stone Construct",
+  "nameJa": null,
+  "origin": "asa",
+  "entityId": "StoneConstruct_Character_BP_Base_C",
+  "group": "Mechanical Creatures",
+  "diet": null,
+  "temperament": "Territorial",
+  "tameable": false,
+  "breedable": false,
+  "rideable": false,
+  "saddle": null,
+  "saddleLevel": null,
+  "wildMaps": null,
+  "breeding": null,
+  "taming": null,
+  "stats": null,
+  "statsRaw": null,
+  "growth": null,
+  "ja": null,
+  "sources": {
+   "breeding": null,
+   "taming": null,
+   "stats": null,
+   "wildMaps": null,
+   "ja": null,
+   "nameJa": null
+  }
+ },
+ {
+  "key": "stonejuggernaut",
+  "name": "Stone Juggernaut",
+  "nameJa": null,
+  "origin": "asa",
+  "entityId": "StoneConstruct_Character_BP_Armored_C",
+  "group": null,
+  "diet": null,
+  "temperament": "Aggressive",
+  "tameable": false,
+  "breedable": false,
+  "rideable": false,
+  "saddle": null,
+  "saddleLevel": null,
+  "wildMaps": null,
+  "breeding": null,
+  "taming": null,
+  "stats": null,
+  "statsRaw": null,
+  "growth": null,
+  "ja": null,
+  "sources": {
+   "breeding": null,
+   "taming": null,
+   "stats": null,
+   "wildMaps": null,
+   "ja": null,
+   "nameJa": null
+  }
+ },
+ {
   "key": "summoner",
   "name": "Summoner",
   "nameJa": "サモナー",
@@ -28718,7 +29020,8 @@
    "The Center",
    "Crystal Isles",
    "Lost Island",
-   "Fjordur"
+   "Fjordur",
+   "Dragontopia"
   ],
   "breeding": {
    "incubationSec": 5999.520508,
@@ -28853,7 +29156,7 @@
    }
   },
   "ja": {
-   "wildMaps": "The Island, The Center, Scorched Earth",
+   "wildMaps": "The Island, The Center, Scorched Earth, Dragontopia",
    "temperament": "逃走",
    "diet": "肉食",
    "breedingNote": "卵生。キブル(優)の材料。",
@@ -28866,7 +29169,7 @@
    "breeding": "dv",
    "taming": "dv+tamingTable",
    "stats": "asb+ja",
-   "wildMaps": "cargo",
+   "wildMaps": "cargo+ja",
    "ja": "wikiwiki",
    "nameJa": "arkja"
   }
@@ -31048,13 +31351,6 @@
   "saddle": "Umbra Saddle",
   "saddleLevel": 65,
   "wildMaps": [
-   "Scorched Earth",
-   "Extinction",
-   "Ragnarok",
-   "Valguero",
-   "The Center",
-   "Astraeos",
-   "Lost Colony",
    "Dragontopia"
   ],
   "breeding": {
@@ -31178,7 +31474,7 @@
    }
   },
   "ja": {
-   "wildMaps": "Dragontopia (Scorched Earth, Extinction, Lost Colony, The Center, Astraeos, Ragnarok, Valguero)",
+   "wildMaps": "Dragontopia",
    "breedingNote": "可。卵生※スキルツリー進行で繁殖可能になる。アンブラはオス個体しか存在しないため交配はルミナと行う",
    "tamingMethod": "特殊テイム。「ドレイクの爪」で野生のアンブラに飛び乗り、",
    "foodPriority": "キブル（未検証）、羊肉、霜降り肉、生肉",
@@ -31514,6 +31810,49 @@
    "wildMaps": "cargo",
    "ja": "wikiwiki",
    "nameJa": "arkja"
+  }
+ },
+ {
+  "key": "vitryon",
+  "name": "Vitryon",
+  "nameJa": null,
+  "origin": "asa",
+  "entityId": "ClassicDragon_Crystal_Character_BP_C",
+  "group": "Reptiles",
+  "diet": "Carnivore",
+  "temperament": "Aggressive",
+  "tameable": true,
+  "breedable": true,
+  "rideable": true,
+  "saddle": "Vitryon Saddle",
+  "saddleLevel": 52,
+  "wildMaps": [
+   "Dragontopia"
+  ],
+  "breeding": null,
+  "taming": null,
+  "stats": {
+   "health": 950,
+   "stamina": 775,
+   "oxygen": 200,
+   "food": 1650,
+   "weight": 450,
+   "torpor": 750,
+   "damage": 64,
+   "speed": 100
+  },
+  "statsRaw": null,
+  "growth": null,
+  "ja": {
+   "wildMaps": "Dragontopia"
+  },
+  "sources": {
+   "breeding": null,
+   "taming": null,
+   "stats": "cargo",
+   "wildMaps": "ja",
+   "ja": "wikiwiki",
+   "nameJa": null
   }
  },
  {
@@ -31935,6 +32274,49 @@
    "wildMaps": "cargo+ja",
    "ja": "wikiwiki",
    "nameJa": "arkja"
+  }
+ },
+ {
+  "key": "xeranox",
+  "name": "Xeranox",
+  "nameJa": null,
+  "origin": "asa",
+  "entityId": "XWing_Character_BP_C",
+  "group": "Reptiles",
+  "diet": "Carnivore",
+  "temperament": "Extremely Aggressive",
+  "tameable": true,
+  "breedable": true,
+  "rideable": true,
+  "saddle": "Xeranox Saddle",
+  "saddleLevel": 58,
+  "wildMaps": [
+   "Dragontopia"
+  ],
+  "breeding": null,
+  "taming": null,
+  "stats": {
+   "health": 1295,
+   "stamina": 795,
+   "oxygen": 175,
+   "food": 2100,
+   "weight": 550,
+   "torpor": 750,
+   "damage": 60,
+   "speed": 100
+  },
+  "statsRaw": null,
+  "growth": null,
+  "ja": {
+   "wildMaps": "Dragontopia"
+  },
+  "sources": {
+   "breeding": null,
+   "taming": null,
+   "stats": "cargo",
+   "wildMaps": "ja",
+   "ja": "wikiwiki",
+   "nameJa": null
   }
  },
  {
@@ -32420,6 +32802,49 @@
    "wildMaps": "cargo+ja",
    "ja": "wikiwiki",
    "nameJa": "arkja"
+  }
+ },
+ {
+  "key": "zuffin",
+  "name": "Zuffin",
+  "nameJa": null,
+  "origin": "asa",
+  "entityId": "DracoPorcupine_Character_BP_C",
+  "group": "Reptiles",
+  "diet": "Carnivore",
+  "temperament": "Evasive",
+  "tameable": true,
+  "breedable": true,
+  "rideable": false,
+  "saddle": null,
+  "saddleLevel": null,
+  "wildMaps": [
+   "Dragontopia"
+  ],
+  "breeding": null,
+  "taming": null,
+  "stats": {
+   "health": 200,
+   "stamina": 260,
+   "oxygen": 150,
+   "food": 1200,
+   "weight": 200,
+   "torpor": 450,
+   "damage": 10,
+   "speed": 100
+  },
+  "statsRaw": null,
+  "growth": null,
+  "ja": {
+   "wildMaps": "Dragontopia"
+  },
+  "sources": {
+   "breeding": null,
+   "taming": null,
+   "stats": "cargo",
+   "wildMaps": "ja",
+   "ja": "wikiwiki",
+   "nameJa": null
   }
  }
 ]
